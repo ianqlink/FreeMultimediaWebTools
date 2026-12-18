@@ -1,0 +1,181 @@
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #465348;
+            color: #333;
+        }
+
+        header {
+            background: #222;
+            color: rgb(255, 161, 67);
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .search {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 30px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: rgba(255, 255, 255, 0.737);
+        }
+
+        .directory {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .card {
+            transition: all 0.1s ease-in-out;
+            display: flex;
+            align-items: center;      /* centra verticalmente el bloque de texto con el ícono */
+            gap: 20px;                /* espacio entre el ícono y el margen del texto */
+            background: rgba(255, 255, 255, 0.486);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            margin-block: 20, 20, 20;
+            }
+        .card:hover {
+            background: rgba(255, 255, 255, 0.648);
+            filter: blur (00.5px);
+            transform: translateX(5px);
+        }
+
+        .card-icon{
+            transition: all 0.2s ease-in-out;
+            flex: 0 0 22%;            /* ocupa el 22% del ancho de la tarjeta y escala con ella */
+            max-width: 72px;         /* tope para que no quede gigante en pantallas anchas */
+            min-width: 72px;          /* tope mínimo para que no desaparezca en móvil */
+            aspect-ratio: 1 / 1;      /* mantiene siempre la forma cuadrada */
+            overflow: hidden;
+            border-radius: 12px;
+            
+            }
+        .card:hover .card-icon {
+             transform: scale(0.90);
+             filter: blur(1px);
+        }
+        .card:hover .card-icon img {
+            transform: scale(1.10);
+            opacity: 0.9;
+            filter: brightness(120%);
+        }
+        /*.card-icon img:hover ~ .card {
+            transform: scale(1.10);
+            opacity: 0.9;
+            filter: brightness(120%);
+        }
+        */
+        .card-icon img { 
+            transition: all 0.1s ease-in-out;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            
+            }
+
+        .card-content {
+            flex: 1;                  /* ocupa todo el resto del ancho disponible */
+            min-width: 0;             /* evita que el texto largo rompa el flex */
+            }
+
+        .card-content h3 {
+            margin-bottom: 10px;
+            font-size: 20px;
+            }
+
+        .card-content p {
+            color: #666;
+            margin-bottom: 6px;
+            overflow:auto ;
+            }
+            
+        .card h3 {
+            margin-bottom: 6px;
+            font-size: 20px;
+            overflow: hidden;
+        }
+
+        .card p {
+            color:rgb(31, 17, 3);
+            margin-bottom: 1px;
+            overflow: clip;
+        }
+        .card p2 {
+            color:rgb(0, 0, 0);
+            margin-bottom: 1px;
+            overflow: clip;
+            size-adjust: 2px;
+            font-weight: bold;
+        }
+        .card a {
+            display: inline-block;
+            margin-top: 6px;
+            color: #be3300;
+            text-decoration: none;
+            overflow: auto;
+        }
+       
+        footer {
+            text-align: center;
+            padding: 35px 20px;
+            background: #222;
+            color: white;
+            margin-top: 40px;
+        }
+        
+        .thumb {
+        width: 5%;          /* o un ancho fijo, ej: 320px q*/
+        aspect-ratio: 1 / 1; /* proporción deseada: 1/1, 4/3, 16/9, etc. */
+        overflow: clip;
+        border-radius: 8px;
+        display: flex;
+        align-items: left;
+        gap: 10px;
+        }
+
+        .thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;    /* llena el recuadro recortando bordes si hace falta */
+        display: block;
+        display: flex;
+        align-items: left;
+        gap: 10px;
+        }
+        .sidebar{
+            /* add space */
+            gap: nothing;
+        }
